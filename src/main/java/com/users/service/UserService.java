@@ -30,6 +30,7 @@ public class UserService {
     }
 
     public User signUp(String name ,String email,String password){
+
         User u=new User();
         if (userRepository.findByEmail(email).isPresent()) {
             throw new RuntimeException("Email already exists");
